@@ -1,0 +1,1 @@
+This page details the process of creating a sandbox app in Procore. Procore has documentation on how to do this so this page adds additional details that are not _explicitly_ stated in the documentation to help alleviate any confusion that might occur when you -- the reader -- try to set up your own sandbox app. 
