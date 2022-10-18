@@ -7,6 +7,6 @@ We suggest becoming familiar with the following concepts/documentation before be
 
 The latter documentation is instrumental to understanding how to develop your code. Some of the processes Procore uses are unlike other services and many questions can be answered simply by a thorough read through their documentation. 
 
-## Building your Application
-* [Create a Procore Sandbox App](https://github.com/rogers-obrien-rad/ProPyCore/wiki/Creating-a-Procore-Sandbox-App)
-* [Setup Connection in Python](https://github.com/rogers-obrien-rad/ProPyCore/wiki/Accessing-Procore-API-with-Python)
+## Building Your Application
+1. [Create a Procore Sandbox App](https://github.com/rogers-obrien-rad/ProPyCore/wiki/Creating-a-Procore-Sandbox-App)
+2. [Setup Connection in Python](https://github.com/rogers-obrien-rad/ProPyCore/wiki/Accessing-Procore-API-with-Python)
