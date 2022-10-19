@@ -25,7 +25,8 @@ To use your app with this Sandbox company, you need to first setup a few things 
     3. At the top, find the button to "Copy Code Snippet" under the "Data Connection" header. Paste this into the `instances` list under `oauth`. We are using "client_credentials" so remove all the filler text for the value for `grant_type`. 
     4. Your manifest should look like:
 
-```json
+```
+json
 {
   "post_installation_instruction": {
     "notes": "For Data Connection Apps, you may need to take additional steps in the third-party App's system to complete the App setup process. For more information, visit the support article below or contact the App developer through the Procore Marketplace.",
@@ -46,6 +47,7 @@ To use your app with this Sandbox company, you need to first setup a few things 
 }
 ```
 
+ 
     5. Now you need to use the "Permissions Builder" to set up which data your app will be able to access from the company. Find the button for "Open Builder" in the top-left under the "Permissions Builder" heading and click that. 
     6. You will need to set the permissions at both the Company and the Project Level. The permissions that you configure will depend on the purpose for your app. Once you have decided on the permissions, click "Update Manifest". You should now see a `permissions` key under `oauth` in your app's json manifest. 
 4. Now you can click the orange button in the bottom right to "Create". 
