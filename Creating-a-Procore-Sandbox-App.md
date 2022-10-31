@@ -48,6 +48,6 @@ json
 ```
 
  
-    5. Now you need to use the "Permissions Builder" to set up which data your app will be able to access from the company. Find the button for "Open Builder" in the top-left under the "Permissions Builder" heading and click that. 
-    6. You will need to set the permissions at both the Company and the Project Level. The permissions that you configure will depend on the purpose for your app. Once you have decided on the permissions, click "Update Manifest". You should now see a `permissions` key under `oauth` in your app's json manifest. 
+5. Now you need to use the "Permissions Builder" to set up which data your app will be able to access from the company. Find the button for "Open Builder" in the top-left under the "Permissions Builder" heading and click that. 
+6. You will need to set the permissions at both the Company and the Project Level. The permissions that you configure will depend on the purpose for your app. Once you have decided on the permissions, click "Update Manifest". You should now see a `permissions` key under `oauth` in your app's json manifest. 
 4. Now you can click the orange button in the bottom right to "Create". 
